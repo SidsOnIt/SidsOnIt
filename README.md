@@ -83,4 +83,5 @@
   </p>
 
   <p style="margin: 10px 0 0 0; font-size: 0.8em;">Disclaimer: I am not affiliated with any of the listed brands, these are simply technologies I use.</p>
+  <p style="margin: 10px 0 0 0; font-size: 0.8em;">AI Disclosure: If any function is AI-generated, I will not post it unless I understand every single line of code completely, and I will disclose it in a comment right above the function as AI Generated (unaltered) or AI Assisted (rewritten by hand). If I completely rewrite a function that was AI-generated, it will then lose the AI tag. I often use AI to generate lists—for example, if I have to export many files in a single mod.rs, I will write the first line and send a picture to the LLM to fill in the rest the same way. This will not be disclosed on my own repos because it's hand-reviewed and a simple administrative task rather than generating logic; however, I will disclose it if contributing to someone else's repo that sets such a standard. AI-generated logic will always be disclosed and fully understood.</p>
 </div>
